@@ -1,20 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <style>
+        :root {
+        --color-beige:#EBEBD8;
+        --color-sage-green:#637545;
+        --color-dark-green:#455230;
+        --color-forest-green:#9BA685;
+      }
+      body{
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        background-color: var(--color-sage-green);
+      }
+      #para1
+      {
+        color: aqua;
+      }
+      #para2
+      {
+        color: greenyellow;
+      }
+      .text-bold{
+        font-weight: bold;
+        color:brown;
+      }
+      .italic{
+        font-style: italic;
+      }
+      .card{
+        border: 2px solid red;
+        border-radius: 4px;
+        width: 200px;
+        text-align: center;
+      }
+      .card-actress {
+        color: coral;
+      }
+      .card-actor{
+        color: darkblue;
+      }
+      .card-actor .card-name{
+        color:darkgreen;
+      }
+    </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>First Web</title>
+    <link rel="stylesheet" href="./css/style.css">
+
 </head>
 <body>
     <h1>This is my first web.</h1>
-  <h2>Appu is innocent.</h2>
+    <h2>Appu is innocent.</h2>
     <h3>Appu is not innocent to be honesr</h3>
     <h4>Appu is cheesyyyyyyy</h4>
     <h5>Appu likes to eat everything.</h5>
     <h6>Appu is furious.</h6>
-    <p>This is my first paragraph. <br> yess </p>
-    <a href="https://www.google.com" target="_blank">This is a link to google</a>
-    <a href="https://www.google.com">google/a>
-        <img src="./images/image.png" alt="This is a image">
+    
+    <p style="color:#c22828; font-family: Arial, sans-serif; font-size: 20px;">This is my first paragraph. <br> yess </p> 
+    <a href="https://www.google.com" target="_blank">This is a link to google</a> <br>
+    <a href="https://www.google.com">google </a> <br> 
+        
+        <img src="./images/image.png" height="100" width="50" style="object-fit: cover;"> <br>
+        <img src="./images/download (2).jpg" height="150" width="50" style="object-fit: contain;"> <br>
+<div class="card">
+  <div class="content">
+    <p> Swikriti </p>
+    <p> Akesha </p>
+  </div>
+  </div>
+
+<div class="card card-actor">
+  <div class="content">
+    <p class="card-name"> Tiger Shroff</p>
+    <p class="card-profession"> Fav hero </p>
+  </div>
+  </div>
+
+<div class="card card-actress">
+  <div class="content">
+    <p class="card-name"> Shraddha Kapoor</p>
+    <p class="card-profession"> Fav heroine </p>
+  </div>
+</div>
 </body>
 </html>
